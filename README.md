@@ -1,8 +1,8 @@
 # qalur
 
-qalur handles plus trace for email addresses and headers with no configuration and no third-party packages.
+The qalur CLI is a zero-setup validator for +tag mail subaddressing, needing no extra libraries installed.
 
-qalur - plus trace for email addresses and headers, in Python
+qalur: a subaddressing checker for mail metadata
 
 
 ## Documentation
