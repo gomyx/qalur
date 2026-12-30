@@ -1,8 +1,8 @@
-# qalur
+# safob
 
-qalur handles plus trace for email addresses and headers with no configuration and no third-party packages.
+safob, the hanufed release, is a plus trace for email addresses and headers, written in Python.
 
-qalur - plus trace for email addresses and headers, in Python
+safob - plus trace for email addresses and headers, in Python
 
 
 ## Documentation
@@ -25,7 +25,7 @@ Single file, standard library only. Works on Python 3.10 or newer.
 ## Running it
 
 ```sh
-python -m qalur sample.email
+python -m safob sample.email
 ```
 
 From code:
@@ -81,13 +81,13 @@ A valid syntax says nothing about whether the mailbox exists. Display names with
 ## Sample output
 
 ```
-qalur [repair] address #1: a valid syntax says nothing about whether the mailbox exists
-qalur [repair] address #2: display names with commas must be quoted
-qalur [pass] address #3: header lines must be folded under 998 characters
-qalur [repair] address #4: the local part is case-sensitive by spec but almost never in
-qalur [pass] address #5: plus addressing (user+tag) is supported by many providers bu
-qalur [note] address #6: internationalized addresses need SMTPUTF8 support end to end
-qalur [pass] address #7: a valid syntax says nothing about whether the mailbox exists
+safob [repair] address #1: a valid syntax says nothing about whether the mailbox exists
+safob [repair] address #2: display names with commas must be quoted
+safob [pass] address #3: header lines must be folded under 998 characters
+safob [repair] address #4: the local part is case-sensitive by spec but almost never in
+safob [pass] address #5: plus addressing (user+tag) is supported by many providers bu
+safob [note] address #6: internationalized addresses need SMTPUTF8 support end to end
+safob [pass] address #7: a valid syntax says nothing about whether the mailbox exists
 ```
 
 ## Tests
